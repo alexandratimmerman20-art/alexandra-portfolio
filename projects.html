@@ -6,10 +6,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- SEO: Page Title -->
     <title>Interior Design Projects | Alexandra Timmerman</title>
 
-    <!-- SEO: Meta Description -->
     <meta name="description" content="Explore Alexandra Timmerman's interior architecture and design projects, including workplace, retail, residential, furniture, lighting, and educational spaces.">
 
     <style>
@@ -26,8 +24,6 @@
             line-height: 1.6;
         }
 
-        /* NAVIGATION */
-
         header {
             background: #f5f3ef;
             padding: 22px 7%;
@@ -42,6 +38,7 @@
             font-size: 23px;
             letter-spacing: 2px;
             color: #554b43;
+            text-decoration: none;
         }
 
         nav a {
@@ -56,8 +53,6 @@
         nav a:hover {
             color: #a56e61;
         }
-
-        /* INTRODUCTION */
 
         .intro {
             padding: 85px 8% 55px;
@@ -79,15 +74,21 @@
         }
 
         .intro p {
-            max-width: 600px;
+            max-width: 650px;
             color: #77716b;
             font-size: 16px;
         }
 
-        /* PROJECT GALLERY */
+        .gallery-heading {
+            padding: 15px 8% 25px;
+            font-family: Georgia, serif;
+            font-size: 30px;
+            font-weight: normal;
+            color: #403b36;
+        }
 
         .projects {
-            padding: 20px 8% 90px;
+            padding: 10px 8% 60px;
             display: grid;
             grid-template-columns: repeat(2, 1fr);
             gap: 55px 35px;
@@ -150,8 +151,6 @@
             color: #8e7770;
         }
 
-        /* FOOTER */
-
         footer {
             background: #ded8d0;
             padding: 35px 8%;
@@ -160,7 +159,9 @@
             font-size: 13px;
         }
 
-        /* MOBILE */
+        footer a {
+            color: #625a52;
+        }
 
         @media (max-width: 700px) {
             header {
@@ -168,8 +169,15 @@
                 gap: 18px;
             }
 
+            nav {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+            }
+
             nav a {
-                margin: 0 8px;
+                margin: 0;
                 font-size: 11px;
             }
 
@@ -179,6 +187,10 @@
 
             .intro h1 {
                 font-size: 40px;
+            }
+
+            .gallery-heading {
+                padding: 15px 7%;
             }
 
             .projects {
@@ -196,150 +208,368 @@
 
 <body>
 
-    <header>
-        <div class="logo">AT.</div>
+<header>
+    <a class="logo" href="index.html">AT.</a>
 
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="about.html">About</a>
-            <a href="projects.html">Projects</a>
-            <a href="studio.html">Studio</a>
-        </nav>
-    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="studio.html">Interactive Studio</a>
+    </nav>
+</header>
 
-    <main>
-        <section class="intro">
-            <small>Selected Work</small>
-            <h1>My Projects</h1>
-            <p>
-                A collection of interior architecture and design projects
-                exploring materials, color, space, and the way people
-                interact with their environments.
-            </p>
-        </section>
+<main>
 
-        <section class="projects" aria-label="Interior design project gallery">
+    <section class="intro">
+        <small>Selected Work</small>
 
-            <!-- PROJECT 1 -->
-            <a href="#" class="project-card">
-                <div class="project-image">
-                    <img src="Images/next-office.jpg"
-                         alt="NEXT Chicago commercial office design featuring collaborative workplace spaces"
-                         onerror="this.style.display='none'">
-                </div>
-                <div class="project-info">
-                    <span class="project-number">01 / COMMERCIAL</span>
-                    <h2>NEXT Chicago Office</h2>
-                    <p>
-                        A creative workplace designed to encourage
-                        collaboration, connection, and new ideas through
-                        thoughtful spaces, materials, and color.
-                    </p>
-                    <span class="project-type">Workplace Design</span>
-                </div>
-            </a>
+        <h1>My Projects</h1>
 
-            <!-- PROJECT 2 -->
-            <a href="#" class="project-card">
-                <div class="project-image">
-                    <img src="Images/toy-store.jpg"
-                         alt="Colorful interactive toy store interior designed for children and families"
-                         onerror="this.style.display='none'">
-                </div>
-                <div class="project-info">
-                    <span class="project-number">02 / RETAIL</span>
-                    <h2>Interactive Toy Store</h2>
-                    <p>
-                        A playful retail environment that combines
-                        shopping, discovery, and interactive experiences
-                        for children and families.
-                    </p>
-                    <span class="project-type">Retail Design</span>
-                </div>
-            </a>
+        <p>
+            A collection of interior architecture and design projects
+            exploring materials, color, space, and the way people
+            interact with their environments.
+        </p>
+    </section>
 
-            <!-- PROJECT 3 -->
-            <a href="#" class="project-card">
-                <div class="project-image">
-                    <img src="Images/dinner-party.jpg"
-                         alt="Modern residential dining space inspired by natural materials and architecture"
-                         onerror="this.style.display='none'">
-                </div>
-                <div class="project-info">
-                    <span class="project-number">03 / RESIDENTIAL</span>
-                    <h2>Dinner Party</h2>
-                    <p>
-                        A modern home concept inspired by natural
-                        materials, open spaces, and the connection
-                        between architecture and nature.
-                    </p>
-                    <span class="project-type">Residential Design</span>
-                </div>
-            </a>
 
-            <!-- PROJECT 4 -->
-            <a href="#" class="project-card">
-                <div class="project-image">
-                    <img src="Images/hrad-display.jpg"
-                         alt="Modular hRAD movable retail display system for artwork and merchandise"
-                         onerror="this.style.display='none'">
-                </div>
-                <div class="project-info">
-                    <span class="project-number">04 / FURNITURE</span>
-                    <h2>hRAD Movable Display System</h2>
-                    <p>
-                        A modular display system designed to adapt
-                        to different artwork, merchandise, and
-                        changing gallery needs.
-                    </p>
-                    <span class="project-type">Furniture & Display Design</span>
-                </div>
-            </a>
+    <!-- LOFT PROJECTS -->
 
-            <!-- PROJECT 5 -->
-            <a href="#" class="project-card">
-                <div class="project-image">
-                    <img src="Images/tide-lamp.jpg"
-                         alt="Tide sculptural lighting design exploring form and translucent light diffusion"
-                         onerror="this.style.display='none'">
-                </div>
-                <div class="project-info">
-                    <span class="project-number">05 / PRODUCT</span>
-                    <h2>Tide Lighting</h2>
-                    <p>
-                        A lighting design exploration focused on
-                        form, light diffusion, and creating a
-                        unique sculptural object.
-                    </p>
-                    <span class="project-type">Product Design</span>
-                </div>
-            </a>
+    <h2 class="gallery-heading">Residential & Loft Design</h2>
 
-            <!-- PROJECT 6 -->
-            <a href="#" class="project-card">
-                <div class="project-image">
-                    <img src="Images/studio-renovation.jpg"
-                         alt="Renovated MIAD student studio interior designed for learning and collaboration"
-                         onerror="this.style.display='none'">
-                </div>
-                <div class="project-info">
-                    <span class="project-number">06 / EDUCATIONAL</span>
-                    <h2>MIAD Student Studio</h2>
-                    <p>
-                        A studio renovation focused on creating
-                        a functional, welcoming, and inspiring
-                        environment for students.
-                    </p>
-                    <span class="project-type">Interior Architecture</span>
-                </div>
-            </a>
+    <section class="projects" aria-label="Loft design projects">
 
-        </section>
-    </main>
+        <article class="project-card">
+            <div class="project-image">
+                <img src="./Images/final bedroom Loft rendering.png"
+                     alt="Final loft bedroom rendering"
+                     loading="lazy">
+            </div>
+            <div class="project-info">
+                <span class="project-number">01 / RESIDENTIAL</span>
+                <h2>Loft Bedroom</h2>
+                <p>Interior rendering exploring residential design, materials, and atmosphere.</p>
+                <span class="project-type">Residential Design</span>
+            </div>
+        </article>
 
-    <footer>
-        Alexandra Timmerman | Interior Architecture & Design
-    </footer>
+        <article class="project-card">
+            <div class="project-image">
+                <img src="./Images/final render kitchen loft.jpg"
+                     alt="Loft kitchen interior rendering"
+                     loading="lazy">
+            </div>
+            <div class="project-info">
+                <span class="project-number">02 / RESIDENTIAL</span>
+                <h2>Loft Kitchen</h2>
+                <p>A kitchen design focused on materials, functionality, and visual details.</p>
+                <span class="project-type">Kitchen Design</span>
+            </div>
+        </article>
+
+        <article class="project-card">
+            <div class="project-image">
+                <img src="./Images/Loft Material Room.png"
+                     alt="Loft material room rendering"
+                     loading="lazy">
+            </div>
+            <div class="project-info">
+                <span class="project-number">03 / MATERIALS</span>
+                <h2>Loft Material Room</h2>
+                <p>An exploration of interior materials, textures, and finishes.</p>
+                <span class="project-type">Material Exploration</span>
+            </div>
+        </article>
+
+        <article class="project-card">
+            <div class="project-image">
+                <img src="./Images/Loft Render.png"
+                     alt="Loft interior rendering"
+                     loading="lazy">
+            </div>
+            <div class="project-info">
+                <span class="project-number">04 / RESIDENTIAL</span>
+                <h2>Loft Interior</h2>
+                <p>A complete interior visualization of a loft environment.</p>
+                <span class="project-type">Interior Architecture</span>
+            </div>
+        </article>
+
+    </section>
+
+
+    <!-- MIAD PROJECTS -->
+
+    <h2 class="gallery-heading">MIAD Studio & Interior Design</h2>
+
+    <section class="projects" aria-label="MIAD studio projects">
+
+        <article class="project-card">
+            <div class="project-image">
+                <img src="./Images/final conference room rendering miad.png"
+                     alt="MIAD conference room rendering"
+                     loading="lazy">
+            </div>
+            <div class="project-info">
+                <span class="project-number">05 / WORKPLACE</span>
+                <h2>Conference Room</h2>
+                <p>A collaborative meeting environment designed for connection and productivity.</p>
+                <span class="project-type">Workplace Design</span>
+            </div>
+        </article>
+
+        <article class="project-card">
+            <div class="project-image">
+                <img src="./Images/FINAL RENDER KITCHEN.jpg"
+                     alt="MIAD kitchen interior rendering"
+                     loading="lazy">
+            </div>
+            <div class="project-info">
+                <span class="project-number">06 / INTERIOR</span>
+                <h2>Kitchen Rendering</h2>
+                <p>An interior design visualization focused on layout and finishes.</p>
+                <span class="project-type">Interior Design</span>
+            </div>
+        </article>
+
+        <article class="project-card">
+            <div class="project-image">
+                <img src="./Images/final render pinup next.jpg"
+                     alt="NEXT pinup area rendering"
+                     loading="lazy">
+            </div>
+            <div class="project-info">
+                <span class="project-number">07 / WORKPLACE</span>
+                <h2>NEXT Pinup Space</h2>
+                <p>A space for displaying ideas, sharing work, and creative collaboration.</p>
+                <span class="project-type">Commercial Design</span>
+            </div>
+        </article>
+
+        <article class="project-card">
+            <div class="project-image">
+                <img src="./Images/mood board final studio reno.jpg"
+                     alt="Studio renovation mood board"
+                     loading="lazy">
+            </div>
+            <div class="project-info">
+                <span class="project-number">08 / CONCEPT</span>
+                <h2>Studio Renovation Mood Board</h2>
+                <p>A collection of design inspiration, colors, and material concepts.</p>
+                <span class="project-type">Concept Development</span>
+            </div>
+        </article>
+
+        <article class="project-card">
+            <div class="project-image">
+                <img src="./Images/seating Miad studio render.jpg"
+                     alt="MIAD studio seating rendering"
+                     loading="lazy">
+            </div>
+            <div class="project-info">
+                <span class="project-number">09 / EDUCATIONAL</span>
+                <h2>MIAD Studio Seating</h2>
+                <p>A seating area designed for comfort and student interaction.</p>
+                <span class="project-type">Studio Design</span>
+            </div>
+        </article>
+
+        <article class="project-card">
+            <div class="project-image">
+                <img src="./Images/miad floor plan.jpg"
+                     alt="MIAD studio floor plan"
+                     loading="lazy">
+            </div>
+            <div class="project-info">
+                <span class="project-number">10 / SPACE PLANNING</span>
+                <h2>MIAD Floor Plan</h2>
+                <p>A planning drawing illustrating the organization of interior spaces.</p>
+                <span class="project-type">Space Planning</span>
+            </div>
+        </article>
+
+    </section>
+
+
+    <!-- COMMERCIAL AND NEXT PROJECTS -->
+
+    <h2 class="gallery-heading">NEXT Commercial Design</h2>
+
+    <section class="projects" aria-label="NEXT commercial interior projects">
+
+        <article class="project-card">
+            <div class="project-image">
+                <img src="./Images/final render cafe.jpg"
+                     alt="Commercial cafe interior rendering"
+                     loading="lazy">
+            </div>
+            <div class="project-info">
+                <span class="project-number">11 / COMMERCIAL</span>
+                <h2>Café</h2>
+                <p>A welcoming café environment designed for gathering and connection.</p>
+                <span class="project-type">Commercial Design</span>
+            </div>
+        </article>
+
+        <article class="project-card">
+            <div class="project-image">
+                <img src="./Images/final render community space.jpg"
+                     alt="Community space interior rendering"
+                     loading="lazy">
+            </div>
+            <div class="project-info">
+                <span class="project-number">12 / COMMUNITY</span>
+                <h2>Community Space</h2>
+                <p>An inviting shared environment designed to bring people together.</p>
+                <span class="project-type">Community Design</span>
+            </div>
+        </article>
+
+        <article class="project-card">
+            <div class="project-image">
+                <img src="./Images/final render community ds.jpg"
+                     alt="Community design interior rendering"
+                     loading="lazy">
+            </div>
+            <div class="project-info">
+                <span class="project-number">13 / COMMUNITY</span>
+                <h2>Community Design</h2>
+                <p>An additional visualization exploring shared interior environments.</p>
+                <span class="project-type">Interior Architecture</span>
+            </div>
+        </article>
+
+        <article class="project-card">
+            <div class="project-image">
+                <img src="./Images/final render office space.jpg"
+                     alt="Commercial office space rendering"
+                     loading="lazy">
+            </div>
+            <div class="project-info">
+                <span class="project-number">14 / WORKPLACE</span>
+                <h2>Office Space</h2>
+                <p>A modern workplace environment designed around function and collaboration.</p>
+                <span class="project-type">Workplace Design</span>
+            </div>
+        </article>
+
+        <article class="project-card">
+            <div class="project-image">
+                <img src="./Images/final render private office.jpg"
+                     alt="Private office interior rendering"
+                     loading="lazy">
+            </div>
+            <div class="project-info">
+                <span class="project-number">15 / WORKPLACE</span>
+                <h2>Private Office</h2>
+                <p>A private workspace designed with comfort and functionality in mind.</p>
+                <span class="project-type">Office Design</span>
+            </div>
+        </article>
+
+        <article class="project-card">
+            <div class="project-image">
+                <img src="./Images/final render reception space.jpg"
+                     alt="Office reception interior rendering"
+                     loading="lazy">
+            </div>
+            <div class="project-info">
+                <span class="project-number">16 / COMMERCIAL</span>
+                <h2>Reception Space</h2>
+                <p>A welcoming first impression through thoughtful interior design.</p>
+                <span class="project-type">Commercial Design</span>
+            </div>
+        </article>
+
+        <article class="project-card">
+            <div class="project-image">
+                <img src="./Images/Final Render waiting space.jpg"
+                     alt="Office waiting area rendering"
+                     loading="lazy">
+            </div>
+            <div class="project-info">
+                <span class="project-number">17 / COMMERCIAL</span>
+                <h2>Waiting Space</h2>
+                <p>A comfortable waiting environment with an inviting atmosphere.</p>
+                <span class="project-type">Interior Design</span>
+            </div>
+        </article>
+
+    </section>
+
+
+    <!-- FLOOR PLANS -->
+
+    <h2 class="gallery-heading">Floor Plans & Technical Drawings</h2>
+
+    <section class="projects" aria-label="Floor plans and technical drawings">
+
+        <article class="project-card">
+            <div class="project-image">
+                <img src="./Images/floor 1 actual plan.jpg"
+                     alt="First floor architectural plan"
+                     loading="lazy">
+            </div>
+            <div class="project-info">
+                <span class="project-number">18 / PLANNING</span>
+                <h2>First Floor Plan</h2>
+                <p>Architectural planning and spatial organization.</p>
+                <span class="project-type">Technical Drawing</span>
+            </div>
+        </article>
+
+        <article class="project-card">
+            <div class="project-image">
+                <img src="./Images/furniture plan floor 2 next.jpg"
+                     alt="NEXT second floor furniture plan"
+                     loading="lazy">
+            </div>
+            <div class="project-info">
+                <span class="project-number">19 / SPACE PLANNING</span>
+                <h2>Second Floor Furniture Plan</h2>
+                <p>Furniture layout and planning for an interior environment.</p>
+                <span class="project-type">Furniture Planning</span>
+            </div>
+        </article>
+
+        <article class="project-card">
+            <div class="project-image">
+                <img src="./Images/NEXT - Floor Plan - LEVEL 07-floor plan 1.jpg"
+                     alt="NEXT Level 07 floor plan one"
+                     loading="lazy">
+            </div>
+            <div class="project-info">
+                <span class="project-number">20 / TECHNICAL</span>
+                <h2>NEXT Level 07 Floor Plan</h2>
+                <p>Technical floor plan documenting the interior layout.</p>
+                <span class="project-type">Architectural Planning</span>
+            </div>
+        </article>
+
+        <article class="project-card">
+            <div class="project-image">
+                <img src="./Images/NEXT - Floor Plan - LEVEL 07-Floor Plan 2.jpg"
+                     alt="NEXT Level 07 floor plan two"
+                     loading="lazy">
+            </div>
+            <div class="project-info">
+                <span class="project-number">21 / TECHNICAL</span>
+                <h2>NEXT Level 07 Floor Plan II</h2>
+                <p>An additional technical drawing of the project layout.</p>
+                <span class="project-type">Architectural Planning</span>
+            </div>
+        </article>
+
+    </section>
+
+</main>
+
+
+<footer>
+    <p>Alexandra Timmerman | Interior Architecture & Design</p>
+    <a href="mailto:your-email@example.com">Get in touch</a>
+</footer>
 
 </body>
 </html>
