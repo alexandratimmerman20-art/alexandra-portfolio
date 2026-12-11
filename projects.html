@@ -1,7 +1,6 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,122 +9,67 @@
 
     <meta name="description" content="Explore Alexandra Timmerman's interior architecture and design projects.">
 
+    <link rel="stylesheet" href="styles.css">
+
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
+        .projects-intro {
+            padding: 80px 8% 45px;
         }
 
-        body {
-            font-family: Arial, sans-serif;
-            background: #f5f3ef;
-            color: #343434;
-            line-height: 1.6;
-        }
-
-        header {
-            background: #f5f3ef;
-            padding: 22px 7%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            border-bottom: 1px solid #ddd8d0;
-        }
-
-        .logo {
+        .projects-intro h1,
+        .gallery-heading {
             font-family: Georgia, serif;
-            font-size: 23px;
-            letter-spacing: 2px;
-            color: #554b43;
-            text-decoration: none;
-        }
-
-        nav a {
-            text-decoration: none;
-            color: #444;
-            margin-left: 28px;
-            font-size: 13px;
-            letter-spacing: 1px;
-            text-transform: uppercase;
-        }
-
-        nav a:hover {
-            color: #a56e61;
-        }
-
-        .intro {
-            padding: 85px 8% 55px;
-            max-width: 1100px;
-        }
-
-        .intro small {
-            color: #a56e61;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-        }
-
-        .intro h1 {
-            font-family: Georgia, serif;
-            font-size: 54px;
             font-weight: normal;
-            margin: 15px 0;
             color: #403b36;
         }
 
-        .intro p {
+        .projects-intro h1 {
+            font-size: 52px;
+            margin: 15px 0;
+        }
+
+        .projects-intro p {
             max-width: 650px;
             color: #77716b;
-            font-size: 16px;
         }
 
         .gallery-heading {
-            padding: 20px 8% 25px;
-            font-family: Georgia, serif;
+            padding: 25px 8%;
             font-size: 30px;
-            font-weight: normal;
-            color: #403b36;
         }
 
-        .projects {
-            padding: 10px 8% 65px;
+        .projects-grid {
+            padding: 10px 8% 60px;
             display: grid;
             grid-template-columns: repeat(2, 1fr);
-            gap: 55px 35px;
+            gap: 45px 35px;
         }
 
         .project-card {
-            display: block;
-            text-decoration: none;
             color: inherit;
+            text-decoration: none;
         }
 
-        .project-image {
+        .project-card img {
             width: 100%;
             height: 330px;
-            background: #e5dfd7;
-            overflow: hidden;
-        }
-
-        .project-image img {
-            width: 100%;
-            height: 100%;
             object-fit: cover;
             display: block;
-            transition: transform .5s ease;
+            background: #e5dfd7;
+            transition: transform .4s ease;
         }
 
-        .project-card:hover .project-image img {
-            transform: scale(1.04);
+        .project-card:hover img {
+            transform: scale(1.02);
         }
 
         .project-info {
-            padding-top: 17px;
+            padding-top: 15px;
         }
 
         .project-number {
-            font-size: 11px;
             color: #a56e61;
+            font-size: 11px;
             letter-spacing: 2px;
         }
 
@@ -137,69 +81,38 @@
         }
 
         .project-info p {
-            font-size: 14px;
             color: #77716b;
-            max-width: 480px;
+            font-size: 14px;
         }
 
         .project-type {
-            display: inline-block;
-            margin-top: 12px;
-            font-size: 11px;
-            text-transform: uppercase;
-            letter-spacing: 1.5px;
             color: #8e7770;
-        }
-
-        footer {
-            background: #ded8d0;
-            padding: 35px 8%;
-            text-align: center;
-            color: #625a52;
-            font-size: 13px;
-        }
-
-        footer a {
-            color: #625a52;
+            font-size: 11px;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            display: inline-block;
+            margin-top: 10px;
         }
 
         @media (max-width: 700px) {
-            header {
-                flex-direction: column;
-                gap: 18px;
+            .projects-intro {
+                padding: 50px 7% 30px;
             }
 
-            nav {
-                display: flex;
-                flex-wrap: wrap;
-                justify-content: center;
-                gap: 12px;
-            }
-
-            nav a {
-                margin: 0;
-                font-size: 11px;
-            }
-
-            .intro {
-                padding: 55px 7% 35px;
-            }
-
-            .intro h1 {
+            .projects-intro h1 {
                 font-size: 40px;
             }
 
             .gallery-heading {
-                padding: 15px 7% 25px;
+                padding: 20px 7%;
             }
 
-            .projects {
+            .projects-grid {
                 grid-template-columns: 1fr;
-                padding: 15px 7% 55px;
-                gap: 40px;
+                padding: 10px 7% 45px;
             }
 
-            .project-image {
+            .project-card img {
                 height: 260px;
             }
         }
@@ -221,10 +134,9 @@
 
 <main>
 
-    <section class="intro">
-        <small>Selected Work</small>
+    <section class="projects-intro">
+        <p class="eyebrow">SELECTED WORK</p>
         <h1>My Projects</h1>
-
         <p>
             A collection of interior architecture and design projects
             exploring materials, color, space, and the way people
@@ -232,127 +144,102 @@
         </p>
     </section>
 
-
-    <!-- RESIDENTIAL AND LOFT DESIGN -->
-
     <h2 class="gallery-heading">Residential & Loft Design</h2>
 
-    <section class="projects">
+    <section class="projects-grid">
 
         <article class="project-card">
-            <div class="project-image">
-                <img src="./Final bedroom Loft rendering.jpg.png"
-                     alt="Final loft bedroom rendering">
-            </div>
+            <img src="./Images/Final bedroom Loft rendering.jpg.png"
+                 alt="Loft bedroom rendering">
             <div class="project-info">
                 <span class="project-number">01 / RESIDENTIAL</span>
                 <h2>Loft Bedroom</h2>
-                <p>A residential interior rendering exploring atmosphere, materials, and detail.</p>
+                <p>A residential interior exploring materials and atmosphere.</p>
                 <span class="project-type">Residential Design</span>
             </div>
         </article>
 
         <article class="project-card">
-            <div class="project-image">
-                <img src="./Loft Render.jpg.png"
-                     alt="Loft interior rendering">
-            </div>
+            <img src="./Images/Loft Render.jpg.png"
+                 alt="Loft interior rendering">
             <div class="project-info">
                 <span class="project-number">02 / RESIDENTIAL</span>
                 <h2>Loft Interior</h2>
-                <p>An interior visualization exploring the character and layout of a loft.</p>
+                <p>An interior visualization exploring the character of a loft.</p>
                 <span class="project-type">Interior Architecture</span>
             </div>
         </article>
 
         <article class="project-card">
-            <div class="project-image">
-                <img src="./Loft Material Room.jpg.png"
-                     alt="Loft material room rendering">
-            </div>
+            <img src="./Images/Loft Material Room.jpg.png"
+                 alt="Loft material room rendering">
             <div class="project-info">
                 <span class="project-number">03 / MATERIALS</span>
                 <h2>Loft Material Room</h2>
-                <p>An exploration of interior materials, textures, and finishes.</p>
+                <p>An exploration of textures, colors, and finishes.</p>
                 <span class="project-type">Material Exploration</span>
             </div>
         </article>
 
     </section>
 
-
-    <!-- COMMERCIAL AND WORKPLACE DESIGN -->
-
     <h2 class="gallery-heading">Commercial & Workplace Design</h2>
 
-    <section class="projects">
+    <section class="projects-grid">
 
         <article class="project-card">
-            <div class="project-image">
-                <img src="./Final Atrium Fron Render.jpg.png"
-                     alt="Contemporary atrium rendering">
-            </div>
+            <img src="./Images/Final Atrium Fron Render.jpg.png"
+                 alt="Contemporary atrium rendering">
             <div class="project-info">
                 <span class="project-number">04 / COMMERCIAL</span>
                 <h2>Atrium Design</h2>
-                <p>A contemporary atrium visualization exploring interior space and atmosphere.</p>
+                <p>A contemporary atrium exploring interior space and atmosphere.</p>
                 <span class="project-type">Commercial Design</span>
             </div>
         </article>
 
         <article class="project-card">
-            <div class="project-image">
-                <img src="./final conference room rendering miad.jpg.png"
-                     alt="MIAD conference room rendering">
-            </div>
+            <img src="./Images/final conference room rendering miad.jpg.png"
+                 alt="MIAD conference room rendering">
             <div class="project-info">
                 <span class="project-number">05 / WORKPLACE</span>
                 <h2>Conference Room</h2>
-                <p>A meeting environment designed for collaboration and connection.</p>
+                <p>A meeting environment designed for collaboration.</p>
                 <span class="project-type">Workplace Design</span>
             </div>
         </article>
 
         <article class="project-card">
-            <div class="project-image">
-                <img src="./seating Miad studio render.jpg"
-                     alt="MIAD studio seating rendering">
-            </div>
+            <img src="./Images/seating Miad studio render.jpg.jpg"
+                 alt="MIAD studio seating rendering">
             <div class="project-info">
                 <span class="project-number">06 / EDUCATIONAL</span>
                 <h2>MIAD Studio Seating</h2>
-                <p>A seating environment designed for comfort and student interaction.</p>
+                <p>A seating environment designed for comfort and interaction.</p>
                 <span class="project-type">Studio Design</span>
             </div>
         </article>
 
         <article class="project-card">
-            <div class="project-image">
-                <img src="./StudioBooths.jpg"
-                     alt="Studio booth design">
-            </div>
+            <img src="./Images/StudioBooths.jpg.jpg"
+                 alt="Studio booth design">
             <div class="project-info">
                 <span class="project-number">07 / STUDIO</span>
                 <h2>Studio Booths</h2>
-                <p>An exploration of booth seating and interior workspace design.</p>
+                <p>An exploration of booth seating and workspace design.</p>
                 <span class="project-type">Interior Design</span>
             </div>
         </article>
 
     </section>
 
-
-    <!-- DESIGN DEVELOPMENT -->
-
     <h2 class="gallery-heading">Design Development & Presentation</h2>
 
-    <section class="projects">
+    <section class="projects-grid">
 
         <article class="project-card">
-            <div class="project-image">
-                <img src="./PinBoard Enscape.jpg"
-                     alt="Enscape design pinboard presentation">
-            </div>
+            <img src="./Images/PinBoard Enscape.jpg.jpg"
+                 alt="Enscape design pinboard">
             <div class="project-info">
                 <span class="project-number">08 / PRESENTATION</span>
                 <h2>Design Pinboard</h2>
@@ -362,10 +249,8 @@
         </article>
 
         <article class="project-card">
-            <div class="project-image">
-                <img src="./final cafe enlarged plan render.jpg"
-                     alt="Enlarged cafe plan rendering">
-            </div>
+            <img src="./Images/final cafe enlarged plan render.jpg"
+                 alt="Enlarged cafe plan rendering">
             <div class="project-info">
                 <span class="project-number">09 / PLANNING</span>
                 <h2>Café Enlarged Plan</h2>
@@ -376,18 +261,13 @@
 
     </section>
 
-
-    <!-- FLOOR PLANS -->
-
     <h2 class="gallery-heading">Floor Plans & Technical Drawings</h2>
 
-    <section class="projects">
+    <section class="projects-grid">
 
         <article class="project-card">
-            <div class="project-image">
-                <img src="./miad floor plan.jpg"
-                     alt="MIAD floor plan">
-            </div>
+            <img src="./Images/miad floor plan.jpg.jpg"
+                 alt="MIAD floor plan">
             <div class="project-info">
                 <span class="project-number">10 / TECHNICAL</span>
                 <h2>MIAD Floor Plan</h2>
